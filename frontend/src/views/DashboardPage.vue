@@ -69,11 +69,9 @@ const employmentByYearChart = ref<any>({})
 const industriesChart = ref<any>({})
 
 async function loadData() {
-      const widgetsData = await getDashboardWidgets(filters)
-      console.log('📊 widgetsData from API:', widgetsData)
-      widgets.value = widgetsData
   try {
     const widgetsData = await getDashboardWidgets(filters)
+    console.log('📊 widgetsData from API:', widgetsData)
     widgets.value = widgetsData
 
     const trendsData = await getTrends(filters)

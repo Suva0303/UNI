@@ -1,0 +1,5 @@
+﻿university_code,local_student_id,birth_year,gender,graduation_year,program_code,program_name,specialization_edu_code,specialization_edu_name,is_employed,company_name,industry_name,specialization_work_code,salary,position,hire_date,works_by_specialty
+RTU_MIREA_001,STU001,2001,М,2024,09.03.01,Информатика и ВТ,SPEC01,Программная инженерия,True,Яндекс,IT,DEV_BACK,150000,Senior Developer,2024-06-01,True
+RTU_MIREA_001,STU002,2002,Ж,2024,09.03.01,Информатика и ВТ,SPEC01,Программная инженерия,True,Сбер,Финансы,DATA_ANALYST,120000,Аналитик,2024-07-15,True
+RTU_MIREA_001,STU003,2001,М,2024,38.03.01,Экономика,SPEC02,Финансовый менеджмент,True,ВТБ,Финансы,FIN_ANALYST,110000,Финансовый аналитик,2024-05-20,False
+RTU_MIREA_001,STU004,2003,Ж,2024,09.03.01,Информатика и ВТ,SPEC03,Искусственный интеллект,False,,,,,,,
