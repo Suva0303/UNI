@@ -1,0 +1,11 @@
+2026-04-06 21:09:43,565 - INFO - ==================================================
+2026-04-06 21:09:43,565 - INFO - НАЧАЛО ETL-ПРОЦЕССА
+2026-04-06 21:09:43,565 - INFO - CSV файл: test_data\test.csv
+2026-04-06 21:09:43,566 - INFO - ==================================================
+2026-04-06 21:09:43,716 - ERROR - ❌ ОШИБКА в ETL: (psycopg2.errors.UndefinedColumn) ОШИБКА:  столбец "task_id" не существует
+LINE 1: DELETE FROM staging.stg_graduates WHERE task_id = 'manual'
+                                                ^
+
+[SQL: DELETE FROM staging.stg_graduates WHERE task_id = %(task_id)s]
+[parameters: {'task_id': 'manual'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
